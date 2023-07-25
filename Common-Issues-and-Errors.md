@@ -14,5 +14,5 @@ See sore issues here:
 https://docs.walletconnect.com/2.0/advanced/migration-from-v1.x/dapps/dapp-checklist#common-errors-and-fixes
 
 Discussions about this particular Error:
-* https://github.com/orgs/WalletConnect/discussions/2998
 * https://github.com/orgs/WalletConnect/discussions/2728
+* https://github.com/orgs/WalletConnect/discussions/2998
