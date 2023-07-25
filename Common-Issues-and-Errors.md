@@ -2,7 +2,7 @@
 
 `Uncaught (in promise) Error: no matching key.history: XXXXX`
 
-WalletConnect might trigger this error in some cases in the latest version of `@multiversx/sdk-wallet-connect-provider@>=4.0.0` that includes `@walletconnect@>=2.8.6`
+WalletConnect might trigger this error in some cases in the latest version of `@multiversx/sdk-wallet-connect-provider` `>=4.0.0` that includes `@walletconnect` `>=2.8.6`
 
 This can be resolved by clearing local storage cache and refreshing in development.
 
